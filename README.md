@@ -25,3 +25,5 @@ Netlify/GitHub Pages gibi yalnız statik barındırma online modu çalıştırma
 4. Start: `npm start`
 5. Render adresini arkadaslarinizla paylasin.
 Not: GitHub Pages/Netlify statik barindirma cunku Socket.IO sunucusunu calistirmiyor.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kaaninho771-sudo/prime-klasik-1)
